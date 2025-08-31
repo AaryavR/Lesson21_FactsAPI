@@ -2,7 +2,7 @@ import requests
 
 url = "https://meowfacts.herokuapp.com/"
 
-def get_random_technology_fact():
+def get_random_cat_fact():
     response = requests.get(url)
     if response.status_code == 200:
         fact_data = response.json()
@@ -14,4 +14,4 @@ while True:
     user_input = input("Please Enter to get a random cat fact or type 'q' to quit...")
     if user_input.lower() == 'q':
         break
-    get_random_technology_fact()
+    get_random_cat_fact()
